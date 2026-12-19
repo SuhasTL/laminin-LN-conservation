@@ -91,7 +91,7 @@ vertebrate species.
 
 ### Conservation Visualization
 
-<img src="alignment_results/LAMB1_LN_conservation.png" alt="LAMB1 LN Domain Conservation" width="100%">
+<img src="alignment_results/LAMB1_LN_conservation.png.png" alt="LAMB1 LN Domain Conservation" width="100%">
 
 **Figure 1:** Multiple sequence alignment of the laminin beta-1 LN domain across six vertebrate species, visualized using Jalview.
 
