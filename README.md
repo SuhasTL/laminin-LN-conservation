@@ -54,7 +54,7 @@ Source: https://www.uniprot.org/uniprotkb/P07942/entry
 | Human | P07942 | Reviewed | 1786 |31 |270 |240 |PROSITE-ProRule: PRU00466 |
 | Mouse | P02469 |Reviewed | 1786 |31 |270 |240 |PROSITE-ProRule: PRU00466 |
 | Cow | F1MNT4 | Unreviewed |1786 |31 |270 |240 |PROSITE: PS51117 |
-| Chicken | Q01635 | Reviewed |303 |1 |202 |202 |PROSITE-ProRule: PRU00466 |
+| Chicken | A0A8V0Y380 | Unreviewed |1785 |29 |268 |240 |PROSITE: PS51117 |
 | Frog | A0A8J0QLR4 | Unreviewed |1782 |30 |269 |240 |PROSITE: PS51117 |
 | Zebrafish | Q8JHV7 | unreviewed |1785 |27 |267 |241 |PROSITE: PS51117 |
 ## Research Log
