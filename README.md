@@ -47,6 +47,16 @@ polymerization.
 
 Source: https://www.uniprot.org/uniprotkb/P07942/entry
 
+### Cross-Species LAMB1 Dataset
+
+| Species | UniProt ID | Review status | Protein length | LN start | LN end | LN length | Annotation source |
+|---|---|---|---|---|---|---|---|
+| Human | P07942 | Reviewed | 1786 |31 |270 |240 |PROSITE-ProRule: PRU00466 |
+| Mouse | P02469 |Reviewed | 1786 |31 |270 |240 |PROSITE-ProRule: PRU00466 |
+| Cow | F1MNT4 | Unreviewed |1786 |31 |270 |240 |PROSITE: PS51117 |
+| Chicken | Q01635 | Reviewed |303 |1 |202 |202 |PROSITE-ProRule: PRU00466 |
+| Frog | A0A8J0QLR4 | Unreviewed |1782 |30 |269 |240 |PROSITE: PS51117 |
+| Zebrafish | Q8JHV7 | unreviewed |1785 |27 |267 |241 |PROSITE: PS51117 |
 ## Research Log
 
 ### Day 1 - 29 November 2026
