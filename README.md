@@ -40,10 +40,10 @@ polymerization.
 | Review status | Reviewed |
 | Protein length | 1786 amino acids |
 | Domain | Laminin N-terminal |
-| Domain start | |
-| Domain end | |
-| Domain length | |
-| Annotation source | |
+| Domain start |31 |
+| Domain end |270 |
+| Domain length |240 |
+| Annotation source |PROSITE-ProRule: PRU00466 |
 
 Source: https://www.uniprot.org/uniprotkb/P07942/entry
 
