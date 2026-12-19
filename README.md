@@ -27,6 +27,26 @@ polymerization.
 - AlphaFold DB
 - PyMOL
 
+## Protein Sequence Data
+
+### Human Laminin Beta-1 (LAMB1)
+
+| Parameter | Details |
+|---|---|
+| Organism | Homo sapiens |
+| Gene | LAMB1 |
+| Protein name | Laminin subunit beta-1 |
+| UniProt accession | P07942 |
+| Review status | Reviewed |
+| Protein length | 1786 amino acids |
+| Domain | Laminin N-terminal |
+| Domain start | |
+| Domain end | |
+| Domain length | |
+| Annotation source | |
+
+Source: https://www.uniprot.org/uniprotkb/P07942/entry
+
 ## Research Log
 
 ### Day 1 - 29 November 2026
