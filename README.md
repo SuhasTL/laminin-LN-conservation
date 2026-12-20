@@ -181,6 +181,73 @@ analysis and structural mapping are required to
 investigate the potential biological significance
 of individual conserved regions.
 
+### Residue-Level Conservation Analysis
+
+#### Objective
+
+To identify fully conserved amino acid regions across
+the LN domains of six vertebrate species and map
+these regions to the full-length human LAMB1 protein
+(P07942).
+
+#### Methodology
+
+- Each alignment position was examined using Python
+  and Biopython.
+- Positions containing identical amino acids across
+  all six species, without alignment gaps, were
+  classified as fully conserved.
+- Continuous stretches of at least five fully
+  conserved amino acids were identified.
+- Alignment positions were mapped to the corresponding
+  residue positions in human LAMB1.
+
+#### Conserved Regions
+
+| Alignment Positions | Human LAMB1 Positions | Conserved Sequence | Length (aa) |
+|---|---|---|---:|
+| 2–16 | 32–46 | EGSCYPATGDLLIGR | 15 |
+| 35–42 | 65–72 | CIVSHLQE | 8 |
+| 67–79 | 96–108 | IENVVTTFAPNRL | 13 |
+| 82–88 | 111–117 | WWQSENG | 7 |
+| 90–96 | 119–125 | ENVTIQL | 7 |
+| 98–119 | 127–148 | LEAEFHFTHLIMTFKTFRPAAM | 22 |
+| 134–142 | 163–171 | YRYFAYDCE | 9 |
+| 164–177 | 193–206 | RYSDIEPSTEGEVI | 14 |
+| 181–185 | 210–214 | LDPAF | 5 |
+| 201–205 | 230–234 | ITNLR | 5 |
+| 210–222 | 239–251 | KLHTLGDNLLDSR | 13 |
+| 227–232 | 256–261 | FKYYYA | 6 |
+
+**Table 3:** Fully conserved amino acid stretches
+and their corresponding residue positions in human
+LAMB1.
+
+#### Results and Interpretation
+
+A highly conserved region of 22 consecutive amino
+acids was identified between residues 127 and 148
+of human LAMB1.
+
+The presence of fully conserved regions across
+evolutionarily divergent species suggests possible
+structural or functional constraints within the
+LN domain.
+
+Further structural analysis is required to investigate
+the biological significance of these conserved residues.
+
+#### Generated Files
+
+| File | Description |
+|---|---|
+| [Conserved Regions](alignment_results/LAMB1_LN_conserved_regions.csv) | Conserved amino acid stretches and their corresponding human LAMB1 residue positions. |
+| [Analysis Notebook](LAMB1_LN_conservation_analysis.ipynb) | Python workflow for quantitative conservation analysis and residue position mapping. |
+
+**Table 4:** Description of files generated during
+residue-level conservation analysis.
+
+Document residue-level conservation analysis and conserved regions
 ### Limitations
 
 Differences in annotated LN-domain boundaries may
@@ -188,6 +255,8 @@ contribute to terminal alignment gaps. Quantitative
 conservation analysis and structural mapping are
 required before drawing conclusions about the
 functional significance of conserved residues.
+
+
 
 ## Research Log
 
