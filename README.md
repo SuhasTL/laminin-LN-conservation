@@ -109,6 +109,78 @@ vertebrate species.
 - Most alignment gaps were observed near the
   C-terminal end of the extracted domains.
 
+### Quantitative Conservation Analysis
+
+#### Pairwise Sequence Identity
+
+Pairwise sequence identity was calculated to quantify
+the amino acid sequence similarity of the laminin
+beta-1 LN domain across the six vertebrate species.
+
+#### Methodology
+
+- The Clustal Omega alignment was imported into
+  Google Colab using Biopython.
+- The alignment was converted into FASTA format
+  while retaining the alignment gaps.
+- Pairwise sequence identity was calculated using
+  Python by comparing amino acids at corresponding
+  alignment positions.
+- Positions containing gaps in either sequence
+  were excluded from the calculation.
+
+**Percentage Identity = (Number of identical residues /
+Number of compared residues) × 100**
+
+#### Pairwise Sequence Identity Matrix
+
+The identity matrix represents the percentage of
+identical amino acids between each pair of species.
+
+
+#### Generated Files
+
+| File | Description |
+|---|---|
+| [Aligned FASTA](alignment_results/LAMB1_LN_aligned.fasta) | Contains the aligned LN-domain amino acid sequences of six vertebrate species, with alignment gaps retained. Used for subsequent conservation and evolutionary analyses. |
+| [Identity Matrix](alignment_results/LAMB1_LN_identity_matrix.txt) | Contains a 6 × 6 matrix of pairwise amino acid sequence identity percentages calculated using Python, excluding positions containing gaps in either sequence. |
+
+
+
+| Species | Human | Mouse | Cow | Chicken | Frog | Zebrafish |
+|---|---:|---:|---:|---:|---:|---:|
+| Human | 100.00 | 98.29 | 98.71 | 90.83 | 83.69 | 83.75 |
+| Mouse | 98.29 | 100.00 | 97.84 | 91.03 | 83.69 | 84.19 |
+| Cow | 98.71 | 97.84 | 100.00 | 90.95 | 83.62 | 83.62 |
+| Chicken | 90.83 | 91.03 | 90.95 | 100.00 | 85.84 | 84.58 |
+| Frog | 83.69 | 83.69 | 83.62 | 85.84 | 100.00 | 82.40 |
+| Zebrafish | 83.75 | 84.19 | 83.62 | 84.58 | 82.40 | 100.00 |
+
+**Table 1:** Pairwise amino acid sequence identity (%)
+of the laminin beta-1 LN domain across six vertebrate
+species. Positions containing alignment gaps in either
+sequence were excluded from the calculation.
+
+#### Observations
+
+- Pairwise sequence identity ranged from 82.40%
+  to 98.71% between different species.
+- Human and cow exhibited the highest pairwise
+  sequence identity (98.71%).
+- Mammalian sequences showed high identity,
+  ranging from 97.84% to 98.71%.
+- Frog and zebrafish exhibited the lowest pairwise
+  sequence identity (82.40%).
+- Despite evolutionary divergence, substantial
+  sequence identity was retained across all six
+  vertebrate species.
+
+These findings suggest that the LN domain is
+evolutionarily conserved. Further residue-level
+analysis and structural mapping are required to
+investigate the potential biological significance
+of individual conserved regions.
+
 ### Limitations
 
 Differences in annotated LN-domain boundaries may
