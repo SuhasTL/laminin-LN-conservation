@@ -248,13 +248,7 @@ the biological significance of these conserved residues.
 residue-level conservation analysis.
 
 Document residue-level conservation analysis and conserved regions
-### Limitations
 
-Differences in annotated LN-domain boundaries may
-contribute to terminal alignment gaps. Quantitative
-conservation analysis and structural mapping are
-required before drawing conclusions about the
-functional significance of conserved residues.
 
 ## Structural Analysis of the LN Domain
 
@@ -332,7 +326,43 @@ Structural prediction confidence does not directly
 establish the functional importance of conserved
 amino acid residues.
 
+### Quantitative Structural Confidence Analysis
 
+To evaluate the structural prediction confidence of the human laminin beta-1 LN domain, per-residue pLDDT scores were extracted from the AlphaFold-predicted structure (UniProt accession: P07942) using the Biopython PDB module in Google Colab.
+
+The analysis covered residues 31–270, corresponding to 240 amino acids. Descriptive statistics were calculated, and residues were classified into four structural confidence categories.
+
+| pLDDT score | Confidence level |
+|---|---|
+| 90–100 | Very high |
+| 70–<90 | High |
+| 50–<70 | Low |
+| <50 | Very low |
+
+#### Structural Confidence Profile
+
+![LAMB1 LN Domain Confidence Profile](structure_analysis/LAMB1_LN_confidence_profile.png)
+
+**Figure:** Per-residue pLDDT confidence profile of the human laminin beta-1 LN domain. Dashed horizontal lines represent the thresholds separating the four structural confidence categories.
+
+#### Generated Files
+
+| File | Description |
+|---|---|
+| `LAMB1_LN_confidence.csv` | Individual residue positions, amino acids and pLDDT scores. |
+| `LAMB1_LN_confidence_summary.csv` | Distribution of residues across structural confidence categories. |
+| `LAMB1_LN_confidence_profile.png` | Graphical representation of per-residue structural confidence. |
+| `LAMB1_LN_structural_analysis.ipynb` | Python notebook containing the methodology and quantitative analysis. |
+
+The pLDDT scores represent local structural prediction confidence and do not independently establish the functional significance or experimental validity of the predicted structure.
+
+### Limitations
+
+Differences in annotated LN-domain boundaries may
+contribute to terminal alignment gaps. Quantitative
+conservation analysis and structural mapping are
+required before drawing conclusions about the
+functional significance of conserved residues.
 
 ## Research Log
 
