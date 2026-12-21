@@ -256,6 +256,82 @@ conservation analysis and structural mapping are
 required before drawing conclusions about the
 functional significance of conserved residues.
 
+## Structural Analysis of the LN Domain
+
+### Objective
+
+To investigate the three-dimensional structure of
+the human laminin beta-1 LN domain and evaluate
+its local structural prediction confidence.
+
+### Structure Retrieval
+
+The predicted structure of human laminin beta-1
+was obtained from the AlphaFold Protein Structure
+Database.
+
+| Parameter | Details |
+|---|---|
+| Protein | Laminin subunit beta-1 |
+| Gene | LAMB1 |
+| Organism | Homo sapiens |
+| UniProt accession | P07942 |
+| Structure source | AlphaFold Database |
+| Model version | v6 |
+| LN-domain positions | 31–270 |
+| Domain length | 240 amino acids |
+| Visualization tool | UCSF ChimeraX |
+
+### Methodology
+
+- The AlphaFold predicted structure was imported
+  into UCSF ChimeraX.
+- Residues 31–270 were selected based on the
+  LN-domain boundaries used in sequence analysis.
+- The LN domain was highlighted within the
+  full-length protein.
+- The domain was displayed separately for
+  detailed structural visualization.
+- Structural prediction confidence was visualized
+  using AlphaFold pLDDT scores.
+
+### LN-Domain Localization
+
+![LN-domain localization](structure_analysis/LAMB1_LN_localization.png)
+
+**Figure:** Localization of the LN domain
+(residues 31–270), highlighted in blue within
+the full-length human laminin beta-1 structure
+shown in grey.
+
+### Structural Prediction Confidence
+
+![LN-domain confidence](structure_analysis/LAMB1_LN_pLDDT.png)
+
+**Figure:** Predicted structure of the human
+laminin beta-1 LN domain coloured according
+to AlphaFold pLDDT confidence scores.
+
+| pLDDT Score | Confidence Level |
+|---|---|
+| 90–100 | Very high |
+| 70–<90 | High |
+| 50–<70 | Low |
+| Below 50 | Very low |
+
+### Generated Files
+
+| File | Description |
+|---|---|
+| [AlphaFold Structure](structure_analysis/AF-P07942-F1-model_v6.pdb) | Original predicted structure of human LAMB1. |
+| [LN-Domain Localization](structure_analysis/LAMB1_LN_localization.png) | Structural localization of the LN domain. |
+| [Confidence Visualization](structure_analysis/LAMB1_LN_pLDDT.png) | LN-domain structure coloured by pLDDT scores. |
+| [ChimeraX Session](structure_analysis/LAMB1_LN_structure_analysis.cxs) | Saved molecular visualization session. |
+
+Structural prediction confidence does not directly
+establish the functional importance of conserved
+amino acid residues.
+
 
 
 ## Research Log
