@@ -345,6 +345,27 @@ The analysis covered residues 31–270, corresponding to 240 amino acids. Descri
 
 **Figure:** Per-residue pLDDT confidence profile of the human laminin beta-1 LN domain. Dashed horizontal lines represent the thresholds separating the four structural confidence categories.
 
+#### Quantitative Structural Confidence Results
+
+The 240 residues of the human laminin beta-1 LN domain were classified into four confidence categories based on their pLDDT scores.
+
+| Confidence Level | pLDDT Range | Number of Residues | Percentage (%) |
+|---|---|---:|---:|
+| Very high | 90–100 | 97 | 40.42 |
+| High | 70–<90 | 125 | 52.08 |
+| Low | 50–<70 | 18 | 7.50 |
+| Very low | <50 | 0 | 0.00 |
+| **Total** | | **240** | **100.00** |
+
+**Table:** Distribution of structural prediction confidence across the human laminin beta-1 LN domain.
+
+#### Interpretation
+
+Of the 240 residues analysed, 222 (92.50%) exhibited high or very high structural prediction confidence. The remaining 18 residues (7.50%) exhibited low confidence, while no residues were classified as having very low confidence.
+
+These results indicate that most of the predicted LN domain has good local structural confidence, supporting its use for subsequent computational mapping of evolutionarily conserved residues. However, regions with lower pLDDT scores should be interpreted cautiously.
+
+High structural prediction confidence does not independently establish functional significance or experimental structural accuracy.
 #### Generated Files
 
 | File | Description |
