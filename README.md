@@ -345,6 +345,7 @@ The analysis covered residues 31–270, corresponding to 240 amino acids. Descri
 
 **Figure:** Per-residue pLDDT confidence profile of the human laminin beta-1 LN domain. Dashed horizontal lines represent the thresholds separating the four structural confidence categories.
 
+#### Quantitative Structural Confidence Results
 Descriptive statistics were calculated from the per-residue pLDDT scores to evaluate the overall structural prediction confidence and its variation across the LN domain.
 
 | Parameter | Value |
@@ -356,7 +357,6 @@ Descriptive statistics were calculated from the per-residue pLDDT scores to eval
 | Standard deviation | 8.81 |
 
 **Table:** Descriptive statistics of per-residue pLDDT scores across the human laminin beta-1 LN domain.
-#### Quantitative Structural Confidence Results
 
 The 240 residues of the human laminin beta-1 LN domain were classified into four confidence categories based on their pLDDT scores.
 
@@ -380,23 +380,25 @@ These findings support the use of the predicted LN domain structure for subseque
 High structural prediction confidence does not independently establish functional significance or experimental structural accuracy.
 #### Generated Files
 
-| File | Description |
+#### Generated Files
+
+| **File** | **Description** |
 |---|---|
 | `LAMB1_LN_confidence.csv` | Individual residue positions, amino acids and pLDDT scores. |
 | `LAMB1_LN_confidence_summary.csv` | Distribution of residues across structural confidence categories. |
+| `LAMB1_LN_confidence_statistics.csv` | Descriptive statistics of per-residue pLDDT scores. |
 | `LAMB1_LN_confidence_profile.png` | Graphical representation of per-residue structural confidence. |
 | `LAMB1_LN_structural_analysis.ipynb` | Python notebook containing the methodology and quantitative analysis. |
 
-The pLDDT scores represent local structural prediction confidence and do not independently establish the functional significance or experimental validity of the predicted structure.
+**Table:** Description of files generated during the quantitative structural confidence analysis of the human laminin beta-1 LN domain.
 
 ### Limitations
 
-Differences in annotated LN-domain boundaries may
-contribute to terminal alignment gaps. Quantitative
-conservation analysis and structural mapping are
-required before drawing conclusions about the
-functional significance of conserved residues.
+Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
 
+The structural analysis relies on an AlphaFold-predicted model rather than an experimentally determined structure. Although most residues exhibited high or very high pLDDT scores, regions with lower confidence require cautious interpretation.
+
+Further evolutionary conservation analysis and structural mapping are required to investigate the potential significance of conserved residues. Sequence conservation and structural prediction alone cannot establish functional significance without experimental validation.
 ## Research Log
 
 ### Day 1 - 29 November 2026
