@@ -345,6 +345,17 @@ The analysis covered residues 31–270, corresponding to 240 amino acids. Descri
 
 **Figure:** Per-residue pLDDT confidence profile of the human laminin beta-1 LN domain. Dashed horizontal lines represent the thresholds separating the four structural confidence categories.
 
+Descriptive statistics were calculated from the per-residue pLDDT scores to evaluate the overall structural prediction confidence and its variation across the LN domain.
+
+| Parameter | Value |
+|---|---:|
+| Total residues | 240 |
+| Mean pLDDT | 86.07 |
+| Minimum pLDDT | 50.28 |
+| Maximum pLDDT | 96.31 |
+| Standard deviation | 8.81 |
+
+**Table:** Descriptive statistics of per-residue pLDDT scores across the human laminin beta-1 LN domain.
 #### Quantitative Structural Confidence Results
 
 The 240 residues of the human laminin beta-1 LN domain were classified into four confidence categories based on their pLDDT scores.
@@ -360,10 +371,11 @@ The 240 residues of the human laminin beta-1 LN domain were classified into four
 **Table:** Distribution of structural prediction confidence across the human laminin beta-1 LN domain.
 
 #### Interpretation
+The human laminin beta-1 LN domain exhibited a mean pLDDT score of 86.07, indicating high overall local structural prediction confidence. The scores ranged from 50.28 to 96.31, with a standard deviation of 8.81, reflecting variation in prediction confidence across the domain.
 
 Of the 240 residues analysed, 222 (92.50%) exhibited high or very high structural prediction confidence. The remaining 18 residues (7.50%) exhibited low confidence, while no residues were classified as having very low confidence.
 
-These results indicate that most of the predicted LN domain has good local structural confidence, supporting its use for subsequent computational mapping of evolutionarily conserved residues. However, regions with lower pLDDT scores should be interpreted cautiously.
+These findings support the use of the predicted LN domain structure for subsequent computational mapping of evolutionarily conserved residues. However, regions with lower pLDDT scores should be interpreted cautiously.
 
 High structural prediction confidence does not independently establish functional significance or experimental structural accuracy.
 #### Generated Files
