@@ -429,6 +429,67 @@ Structural superposition was performed using the Matchmaker tool in UCSF Chimera
 | `LAMB1_LN_structural_superposition.png` | Structural superposition figure |
 | `LAMB1_LN_structural_comparison.cxs` | Saved ChimeraX session |
 | `LAMB1_LN_alignment_log.html` | Structural alignment log and RMSD results |
+
+### Structural Mapping of Conserved Residues
+
+#### Objective
+
+To investigate the spatial distribution of conserved amino acid regions within the laminin beta-1 LN domain and examine their corresponding locations in predicted and experimentally determined structures.
+
+#### Methodology
+
+Conserved stretches identified through multiple sequence alignment of six vertebrate species were mapped onto the AlphaFold-predicted human LAMB1 LN domain using UCSF ChimeraX.
+
+Sequence alignment between the predicted human structure and the experimental mouse structure (PDB ID: 4AQS) was used to establish residue correspondence. Residues without resolved experimental coordinates were excluded from the experimental structural visualisation.
+
+Conserved stretches were highlighted in red, while the remaining residues were displayed in grey.
+
+#### Mapping onto the Predicted Structure
+
+![Conserved regions in the predicted LN domain](structure_analysis/LAMB1_LN_conserved_cartoon.png)
+
+**Figure:** Cartoon representation of the human LAMB1 LN domain showing conserved amino acid stretches identified through multiple sequence alignment.
+
+![Surface representation of conserved regions](structure_analysis/LAMB1_LN_conserved_surface.png)
+
+**Figure:** Molecular surface representation showing the spatial distribution of conserved regions within the predicted LN domain.
+
+#### Mapping onto the Experimental Structure
+
+![Conserved regions in the experimental structure](structure_analysis/LAMB1_LN_experimental_conservation.png)
+
+**Figure:** Structural mapping of corresponding conserved residues onto the experimentally determined mouse laminin beta-1 structure.
+#### Mapping onto the Experimental Structure
+
+**Observations:**
+
+The mapped conserved residues were distributed across both beta-sheet and loop regions of the experimentally determined LN domain. Several conserved stretches were located within the central beta-sheet architecture. Five residues lacked resolved experimental coordinates and were therefore excluded from the structural mapping. These observations provide a basis for further investigation of residue conservation and solvent accessibility.
+#### Quantitative Residue Mapping
+
+| Parameter | Result |
+|---|---:|
+| Conserved stretches identified | 12 |
+| Residues within conserved stretches | 124 |
+| Successfully mapped experimental residues | 119 |
+| Residues without resolved experimental coordinates | 5 |
+| Successful mapping percentage | 95.97% |
+
+The five residues without resolved experimental coordinates were excluded from the experimental visualisation. Structural mapping provides a basis for subsequent evolutionary conservation and solvent accessibility analyses.
+
+#### Generated Files
+
+| File | Description |
+|---|---|
+| `LAMB1_LN_conserved_cartoon.png` | Conserved regions on the predicted structure |
+| `LAMB1_LN_conserved_surface.png` | Molecular surface representation |
+| `LAMB1_LN_experimental_conservation.png` | Conserved regions on the experimental structure |
+| `LAMB1_LN_residue_mapping.csv` | Correspondence between human and experimental residue positions |
+| `LAMB1_LN_conserved_mapping.cxs` | Predicted structure mapping session |
+| `LAMB1_LN_experimental_conservation.cxs` | Experimental structure mapping session |
+
+#### Limitations
+
+Sequence conservation and structural localisation alone do not establish the functional importance of individual residues. Further solvent accessibility analysis and experimental investigation are required to assess their potential involvement in laminin interactions.
 ### Limitations
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
