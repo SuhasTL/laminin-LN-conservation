@@ -380,7 +380,6 @@ These findings support the use of the predicted LN domain structure for subseque
 High structural prediction confidence does not independently establish functional significance or experimental structural accuracy.
 #### Generated Files
 
-#### Generated Files
 
 | **File** | **Description** |
 |---|---|
@@ -392,6 +391,44 @@ High structural prediction confidence does not independently establish functiona
 
 **Table:** Description of files generated during the quantitative structural confidence analysis of the human laminin beta-1 LN domain.
 
+### Comparison with Experimentally Determined Structure
+
+#### Objective
+
+To assess the structural agreement between the AlphaFold-predicted human LAMB1 LN domain and an experimentally determined laminin beta-1 structure.
+
+#### Methodology
+
+The LN domain (residues 31–270) was extracted from the AlphaFold-predicted human LAMB1 structure (UniProt accession: P07942) using Biopython. An experimental structure was obtained from the RCSB Protein Data Bank.
+
+Structural superposition was performed using the Matchmaker tool in UCSF ChimeraX. Root mean square deviation (RMSD) and the number of aligned residue pairs were recorded to assess structural similarity.
+
+#### Structural Superposition
+
+![Structural superposition of the LAMB1 LN domain](structure_analysis/LAMB1_LN_structural_superposition.png)
+
+**Figure:** Structural superposition of the AlphaFold-predicted human LAMB1 LN domain (blue) and the experimental structure (orange).
+
+#### Quantitative Structural Comparison
+
+| Parameter | Result |
+|---|---|
+| Predicted structure | AlphaFold P07942 |
+| Experimental PDB ID | Pending verification |
+| Alignment tool | ChimeraX Matchmaker |
+| Total aligned residue pairs | Pending verification |
+| RMSD before pruning (Å) | Pending verification |
+| Residue pairs retained after pruning | Pending verification |
+| RMSD after pruning (Å) | Pending verification |
+
+#### Generated Files
+
+| File | Description |
+|---|---|
+| `LAMB1_LN_domain.pdb` | Extracted human LN domain structure |
+| `LAMB1_LN_structural_superposition.png` | Structural superposition figure |
+| `LAMB1_LN_structural_comparison.cxs` | Saved ChimeraX session |
+| `LAMB1_LN_alignment_log.html` | Structural alignment log and RMSD results |
 ### Limitations
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
