@@ -491,21 +491,205 @@ The five residues without resolved experimental coordinates were excluded from t
 
 Sequence conservation and structural localisation alone do not establish the functional importance of individual residues. Further solvent accessibility analysis and experimental investigation are required to assess their potential involvement in laminin interactions.
 
-### Evolutionary Conservation Analysis Using ConSurf
+## Evolutionary Conservation Analysis Using ConSurf
 
-#### Objective
+### Background and Rationale
 
-To assess residue-specific evolutionary conservation within the human LAMB1 LN domain using a broader set of homologous protein sequences and compare the results with the previous six-species conservation analysis.
+The initial multiple sequence alignment of six vertebrate species revealed substantial sequence conservation within the laminin beta-1 LN domain. However, sequence identity across a limited number of species does not necessarily reflect the evolutionary constraints acting on individual amino acid residues.
+
+To extend the initial analysis, ConSurf was used to estimate residue-specific evolutionary conservation using a broader set of homologous protein sequences while accounting for their evolutionary relationships.
+
+### Objectives
+
+- To quantify residue-specific evolutionary conservation across the human LAMB1 LN domain.
+- To investigate the spatial distribution of conserved and variable residues within the three-dimensional structure.
+- To compare evolutionary conservation estimated by ConSurf with sequence conservation identified through the six-species multiple sequence alignment.
+- To identify candidate residues for subsequent solvent accessibility and physicochemical analyses.
+
+### Input Structure and Computational Tools
+
+| Parameter | Description |
+|---|---|
+| Protein | Human laminin beta-1 (LAMB1) |
+| UniProt accession | P07942 |
+| Structural source | AlphaFold Protein Structure Database |
+| Domain | Laminin N-terminal (LN) domain |
+| Chain | A |
+| Residue range | 31–270 |
+| Total residues | 240 |
+| Input structure | `LAMB1_LN_domain.pdb` |
+| Evolutionary conservation tool | ConSurf |
+| Quantitative analysis | Python, pandas |
+| Graphical analysis | Matplotlib, matplotlib-venn |
+| Structural visualisation | UCSF ChimeraX |
+
+### Methodology
+
+The extracted AlphaFold-predicted human LAMB1 LN domain structure was submitted to the ConSurf server for evolutionary conservation analysis.
+
+ConSurf estimates residue-specific evolutionary conservation from homologous protein sequences while accounting for evolutionary relationships. The resulting normalised conservation scores are converted into nine conservation grades, ranging from grade 1 (variable) to grade 9 (highly conserved).
+
+The original ConSurf output was processed using Python to extract residue positions, amino acid identities, normalised conservation scores, conservation grades and insufficient-data indicators.
+
+Residue numbering was validated against the original human LAMB1 sequence positions. The processed dataset contained 240 unique residue positions spanning residues 31–270.
+
+For quantitative interpretation, conservation grades were grouped into three analytical categories:
+
+- Variable residues: grades 1–3
+- Intermediate conservation: grades 4–7
+- Highly conserved residues: grades 8–9
+
+These categories were defined for the purposes of the present analysis.
+
+### Quantitative Conservation Results
+
+All 240 LN domain residues were assigned conservation grades. No residues were flagged by ConSurf as having insufficient data.
+
+| Conservation Grade | Number of Residues | Percentage (%) |
+|---|---:|---:|
+| 1 | 13 | 5.42 |
+| 2 | 9 | 3.75 |
+| 3 | 19 | 7.92 |
+| 4 | 27 | 11.25 |
+| 5 | 37 | 15.42 |
+| 6 | 24 | 10.00 |
+| 7 | 43 | 17.92 |
+| 8 | 33 | 13.75 |
+| 9 | 35 | 14.58 |
+| **Total** | **240** | **100.00** |
+
+**Table:** Distribution of residue-specific evolutionary conservation grades within the human LAMB1 LN domain.
+
+![ConSurf conservation grade distribution](consurf_analysis/LAMB1_LN_ConSurf_distribution.png)
+
+**Figure:** Distribution of evolutionary conservation grades across the 240 residues of the human LAMB1 LN domain.
+
+Grade 7 was the most frequently observed conservation grade, accounting for 43 residues (17.92%). A total of 35 residues (14.58%) received the highest conservation grade of 9.
+
+The grouped conservation results are presented below.
+
+| Conservation Category | Grade Range | Number of Residues | Percentage (%) |
+|---|---:|---:|---:|
+| Variable | 1–3 | 41 | 17.08 |
+| Intermediate | 4–7 | 131 | 54.58 |
+| Highly conserved | 8–9 | 68 | 28.33 |
+
+**Table:** Classification of LN domain residues according to their evolutionary conservation grades.
+
+The analysis identified 68 highly conserved residues, representing 28.33% of the LN domain. The remaining residues exhibited varying degrees of evolutionary conservation, indicating that conservation is not uniformly distributed across the domain.
+
+### Residue-Level Evolutionary Conservation Profile
+
+To examine the distribution of evolutionary conservation along the primary amino acid sequence, residue-specific conservation grades were plotted against the original human LAMB1 residue positions.
+
+![Residue-level evolutionary conservation profile](consurf_analysis/LAMB1_LN_ConSurf_profile.png)
+
+**Figure:** Residue-level evolutionary conservation profile of the human LAMB1 LN domain. Residues assigned conservation grades 8 and 9 are highlighted in maroon, and the dashed horizontal line indicates the threshold selected for high conservation.
+
+This analysis provides a residue-level representation of evolutionary conservation and enables the identification of highly conserved positions for subsequent structural investigation.
+
+### Structural Visualisation of Evolutionary Conservation
+
+The ConSurf-generated structural session was visualised using UCSF ChimeraX. Both cartoon and molecular surface representations were generated to examine the relationship between evolutionary conservation and the three-dimensional organisation of the LN domain.
+
+#### Cartoon Representation
+
+![ConSurf cartoon representation](consurf_analysis/LAMB1_LN_ConSurf_cartoon.png)
+
+**Figure:** Cartoon representation of the AlphaFold-predicted human LAMB1 LN domain coloured according to ConSurf evolutionary conservation grades. Cyan represents lower conservation, white represents intermediate conservation, and maroon represents higher conservation.
+
+The cartoon representation revealed that highly conserved residues were distributed across different structural elements, including beta-sheet and loop regions.
+
+#### Molecular Surface Representation
+
+![ConSurf molecular surface representation](consurf_analysis/LAMB1_LN_ConSurf_surface.png)
+
+**Figure:** Molecular surface representation of the human LAMB1 LN domain coloured according to residue-specific evolutionary conservation grades.
+
+The molecular surface representation revealed regions of high evolutionary conservation alongside regions of lower conservation. Several maroon-coloured patches were visible on the displayed molecular surface.
+
+These observations provide a basis for investigating whether conserved residues are solvent-accessible and potentially involved in molecular interactions. Quantitative solvent accessibility analysis is required before drawing conclusions regarding residue exposure.
+
+### Comparative Analysis of Sequence and Evolutionary Conservation
+
+#### Rationale
+
+The initial six-species multiple sequence alignment identified conserved stretches containing at least five consecutive identical amino acid residues. However, this approach and ConSurf use different criteria for identifying conservation.
+
+A comparative analysis was therefore performed to investigate the overlap between the residues identified by these two approaches.
 
 #### Methodology
 
-The extracted human LAMB1 LN domain structure (residues 31–270) was submitted to the ConSurf server for evolutionary conservation analysis. ConSurf assigns conservation grades ranging from 1 (variable) to 9 (highly conserved), accounting for evolutionary relationships among homologous sequences.
+Human LAMB1 residue positions corresponding to the previously identified conserved stretches were extracted from the six-species conservation dataset.
 
-#### Analysis Status
+Residues assigned conservation grades 8 and 9 were extracted from the processed ConSurf dataset.
 
-The ConSurf analysis has been completed, and the generated files have been retrieved. Quantitative comparison with the previous conservation analysis is in progress.
+Python set operations were used to identify:
 
-The original output files are available in the [ConSurf Analysis](consurf_analysis/) directory.
+- Residues satisfying both conservation criteria.
+- Residues belonging only to the selected six-species conserved stretches.
+- Residues satisfying only the ConSurf high-conservation criterion.
+- Residues satisfying neither criterion.
+
+All comparisons were performed using the original human LAMB1 residue numbering.
+
+#### Quantitative Comparison
+
+| Parameter | Result |
+|---|---:|
+| Total LN domain residues | 240 |
+| Six-species conserved stretch residues | 124 |
+| ConSurf highly conserved residues | 68 |
+| Common conserved residues | 45 |
+| Six-species conserved stretches only | 79 |
+| ConSurf highly conserved only | 23 |
+| Neither criterion satisfied | 93 |
+| Six-species conserved stretch residues assigned ConSurf grades 8–9 | 36.29% |
+| ConSurf highly conserved residues within six-species conserved stretches | 66.18% |
+| Common conserved residues as a percentage of the LN domain | 18.75% |
+
+**Table:** Quantitative comparison between six-species sequence conservation and ConSurf evolutionary conservation.
+
+![Comparison of sequence and evolutionary conservation](consurf_analysis/LAMB1_LN_ConSurf_overlap.png)
+
+**Figure:** Venn diagram illustrating the overlap between residues within six-species conserved stretches and highly conserved residues identified by ConSurf.
+
+#### Common Conserved Residues
+
+A total of 45 residues satisfied both conservation criteria.
+
+The corresponding human LAMB1 residue positions were:
+
+34, 35, 37, 41, 42, 43, 45, 46, 65, 98, 111, 112, 113, 114, 116, 121, 127, 128, 131, 134, 135, 140, 142, 143, 144, 145, 147, 148, 165, 167, 170, 194, 195, 203, 205, 231, 232, 233, 234, 244, 245, 257, 259, 260 and 261.
+
+The residue-specific details, including amino acid identities, conservation scores and conservation grades, are available in the [common conserved residues dataset](consurf_analysis/LAMB1_LN_common_conserved_residues.csv).
+
+### Interpretation and Discussion
+
+The comparative analysis demonstrated that 45 residues satisfied both the six-species conserved-stretch criterion and the ConSurf high-conservation criterion.
+
+Approximately 66.18% of the highly conserved residues identified by ConSurf were located within the previously identified six-species conserved stretches. Conversely, 36.29% of the residues belonging to these conserved stretches received ConSurf grades of 8 or 9.
+
+The incomplete overlap is not necessarily indicative of disagreement between the methods. The six-species analysis identifies identical residues within selected contiguous sequence stretches, whereas ConSurf estimates evolutionary conservation at individual residue positions using a broader homologous sequence dataset.
+
+The 23 residues identified exclusively by the ConSurf high-conservation criterion may represent conserved positions outside the previously selected contiguous stretches. Similarly, the 79 residues identified exclusively by the six-species conserved-stretch criterion may exhibit conservation within the selected vertebrate species without receiving the highest evolutionary conservation grades in the broader analysis.
+
+The 45 common conserved residues were selected as candidates for subsequent structural and physicochemical investigation.
+
+Further analysis of their solvent accessibility, structural environment and potential pH-dependent properties may help prioritise residues for future experimental investigation.
+
+### Limitations of Evolutionary Conservation Analysis
+
+- Conservation grades depend on homologous sequence selection, alignment quality and the evolutionary model employed.
+- The broader ConSurf homologous sequence dataset may not consist exclusively of LAMB1 orthologues.
+- The six-species analysis considers selected conserved stretches rather than every individually identical residue.
+- The threshold of grades 8–9 represents an analytical choice for defining high conservation.
+- The structural visualisations are based on an AlphaFold-predicted structure rather than an experimentally determined human LN domain structure.
+- Evolutionary conservation and structural localisation alone do not demonstrate functional importance or involvement in laminin polymerisation.
+
+### Data Availability and Reproducibility
+
+The original ConSurf outputs, processed residue-level datasets, quantitative comparison tables, Python analysis notebook and structural visualisations are available in the [ConSurf Analysis](consurf_analysis/) directory.
 ### Limitations
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
