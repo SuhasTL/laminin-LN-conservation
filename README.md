@@ -490,6 +490,22 @@ The five residues without resolved experimental coordinates were excluded from t
 #### Limitations
 
 Sequence conservation and structural localisation alone do not establish the functional importance of individual residues. Further solvent accessibility analysis and experimental investigation are required to assess their potential involvement in laminin interactions.
+
+### Evolutionary Conservation Analysis Using ConSurf
+
+#### Objective
+
+To assess residue-specific evolutionary conservation within the human LAMB1 LN domain using a broader set of homologous protein sequences and compare the results with the previous six-species conservation analysis.
+
+#### Methodology
+
+The extracted human LAMB1 LN domain structure (residues 31–270) was submitted to the ConSurf server for evolutionary conservation analysis. ConSurf assigns conservation grades ranging from 1 (variable) to 9 (highly conserved), accounting for evolutionary relationships among homologous sequences.
+
+#### Analysis Status
+
+The ConSurf analysis has been completed, and the generated files have been retrieved. Quantitative comparison with the previous conservation analysis is in progress.
+
+The original output files are available in the [ConSurf Analysis](consurf_analysis/) directory.
 ### Limitations
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
