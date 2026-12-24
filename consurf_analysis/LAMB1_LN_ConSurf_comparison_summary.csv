@@ -1,0 +1,8 @@
+Parameter,Result
+Six-species conserved stretch residues,124.0
+ConSurf highly conserved residues,68.0
+Common conserved residues,45.0
+Six-species only,79.0
+ConSurf only,23.0
+Percentage of six-species residues supported by ConSurf,36.29
+Percentage of ConSurf residues within six-species conserved stretches,66.18
