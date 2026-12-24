@@ -666,9 +666,12 @@ The residue-specific details, including amino acid identities, conservation scor
 
 ### Interpretation and Discussion
 
+
 The comparative analysis demonstrated that 45 residues satisfied both the six-species conserved-stretch criterion and the ConSurf high-conservation criterion.
 
 Approximately 66.18% of the highly conserved residues identified by ConSurf were located within the previously identified six-species conserved stretches. Conversely, 36.29% of the residues belonging to these conserved stretches received ConSurf grades of 8 or 9.
+
+To further quantify the overlap between the two conservation approaches, the Jaccard similarity coefficient was calculated as the ratio of common conserved residues to the total number of unique residues identified by either approach. The resulting coefficient was 0.3061 (30.61%), indicating partial overlap between the two conservation criteria. This value provides a descriptive measure of similarity between the selected residue sets rather than a statistical validation of either approach.
 
 The incomplete overlap is not necessarily indicative of disagreement between the methods. The six-species analysis identifies identical residues within selected contiguous sequence stretches, whereas ConSurf estimates evolutionary conservation at individual residue positions using a broader homologous sequence dataset.
 
@@ -677,7 +680,6 @@ The 23 residues identified exclusively by the ConSurf high-conservation criterio
 The 45 common conserved residues were selected as candidates for subsequent structural and physicochemical investigation.
 
 Further analysis of their solvent accessibility, structural environment and potential pH-dependent properties may help prioritise residues for future experimental investigation.
-
 ### Limitations of Evolutionary Conservation Analysis
 
 - Conservation grades depend on homologous sequence selection, alignment quality and the evolutionary model employed.
