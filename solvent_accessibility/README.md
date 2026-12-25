@@ -31,12 +31,7 @@ Structural visualisations have been generated. Quantitative datasets, accessibil
 
 The exposed common conserved residues containing ionisable side chains will be investigated through computational prediction of pKa values and pH-dependent protonation behaviour.
 
-## References
-- Shrake A, Rupley JA. (1973). Environment and exposure to solvent of protein atoms. Lysozyme and insulin. *Journal of Molecular Biology*, 79(2), 351–371.  
-  https://doi.org/10.1016/0022-2836(73)90011-9
 
-- Tien MZ, Meyer AG, Sydykova DK, Spielman SJ, Wilke CO. (2013). Maximum Allowed Solvent Accessibilities of Residues in Proteins. *PLOS ONE*, 8(11), e80635.  
-  https://doi.org/10.1371/journal.pone.0080635
 
 - Cock PJA et al. (2009). Biopython: freely available Python tools for computational molecular biology and bioinformatics. *Bioinformatics*, 25(11), 1422–1423.  
   https://doi.org/10.1093/bioinformatics/btp163
