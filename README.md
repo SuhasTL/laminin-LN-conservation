@@ -692,6 +692,83 @@ Further analysis of their solvent accessibility, structural environment and pote
 ### Data Availability and Reproducibility
 
 The original ConSurf outputs, processed residue-level datasets, quantitative comparison tables, Python analysis notebook and structural visualisations are available in the [ConSurf Analysis](consurf_analysis/) directory.
+
+## Solvent Accessibility Analysis
+
+### Background and Rationale
+
+The comparative conservation analysis identified 45 residues satisfying both the six-species conserved-stretch criterion and the ConSurf high-conservation criterion. However, evolutionary conservation alone does not provide information regarding the structural environment or solvent accessibility of these residues.
+
+Solvent accessibility analysis was therefore performed to distinguish exposed and buried residues and identify candidates for subsequent pH-dependent physicochemical investigation.
+
+### Objectives
+
+- To calculate solvent-accessible surface area (SASA) and relative solvent accessibility (RSA) for all 240 LN domain residues.
+- To compare residue accessibility between the isolated LN domain and the full-length LAMB1 protein.
+- To investigate the solvent accessibility of the 45 common conserved residues.
+- To identify exposed conserved residues containing potentially ionisable side chains.
+
+### Computational Methodology
+
+Solvent-accessible surface area was calculated using the Shrake–Rupley algorithm implemented in Biopython.
+
+Both the isolated LN domain and the full-length AlphaFold-predicted human LAMB1 structure were analysed to examine the influence of neighbouring domains on residue accessibility.
+
+| Parameter | Description |
+|---|---|
+| Protein | Human laminin beta-1 (LAMB1) |
+| UniProt accession | P07942 |
+| Residue range | 31–270 |
+| Total residues | 240 |
+| Common conserved residues | 45 |
+| SASA calculation method | Shrake–Rupley algorithm |
+| Solvent probe radius | 1.4 Å |
+| Sampling points per atom | 960 |
+| RSA reference values | Tien et al. (2013) |
+| Primary structural context | Full-length AlphaFold-predicted LAMB1 |
+| Exposure threshold | RSA ≥ 25% |
+| Quantitative analysis | Python, Biopython, pandas |
+| Structural visualisation | UCSF ChimeraX |
+
+Relative solvent accessibility was calculated by dividing the observed residue-specific SASA by the corresponding amino acid-specific maximum accessible surface area and multiplying by 100.
+
+Residues with RSA values of at least 25% were classified as exposed, while residues below this threshold were classified as buried. This threshold was selected for the purposes of the present analysis.
+
+### Structural Visualisation of Conserved Residue Accessibility
+
+The common conserved residues were mapped onto the AlphaFold-predicted LN domain structure using UCSF ChimeraX according to their calculated accessibility.
+
+#### Cartoon Representation
+
+![Structural mapping of conserved residue accessibility](solvent_accessibility/LAMB1_LN_accessibility_cartoon.png)
+
+**Figure:** Cartoon representation of the human LAMB1 LN domain showing exposed common conserved residues in red, buried common conserved residues in blue and other residues in grey.
+
+#### Molecular Surface Representation
+
+![Molecular surface representation of exposed conserved residues](solvent_accessibility/LAMB1_LN_exposed_conserved_surface.png)
+
+**Figure:** Molecular surface representation of the isolated LN domain highlighting the spatial distribution of conserved residues classified according to their full-protein relative solvent accessibility.
+
+#### Mapping of Exposed Ionisable Residues
+
+![Structural mapping of exposed conserved ionisable residues](solvent_accessibility/LAMB1_LN_exposed_ionisable_surface.png)
+
+**Figure:** Molecular surface representation highlighting exposed common conserved residues containing potentially ionisable side chains in orange.
+
+These residues provide candidates for subsequent computational investigation of pH-dependent protonation behaviour.
+
+### Limitations
+
+The accessibility calculations are based on an AlphaFold-predicted single-chain structure and do not account for the complete laminin heterotrimer or polymerisation complex.
+
+The molecular surface visualisations represent the isolated LN domain, whereas the primary accessibility classification is derived from the full-length predicted protein.
+
+Furthermore, residue-level solvent accessibility does not necessarily establish the accessibility of an individual ionisable side chain. Predicted accessibility and evolutionary conservation alone cannot demonstrate functional involvement in laminin interactions.
+
+### Data Availability
+
+The computational analysis, residue-level datasets and structural visualisations are documented in
 ### Limitations
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
