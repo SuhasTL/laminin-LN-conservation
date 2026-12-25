@@ -776,7 +776,21 @@ Differences in annotated LN-domain boundaries may contribute to terminal alignme
 The structural analysis relies on an AlphaFold-predicted model rather than an experimentally determined structure. Although most residues exhibited high or very high pLDDT scores, regions with lower confidence require cautious interpretation.
 
 Further evolutionary conservation analysis and structural mapping are required to investigate the potential significance of conserved residues. Sequence conservation and structural prediction alone cannot establish functional significance without experimental validation.
-## Research Log
+
+### Refrence
+- Shrake A, Rupley JA. (1973). Environment and exposure to solvent of protein atoms. Lysozyme and insulin. *Journal of Molecular Biology*, 79(2), 351–371.  
+  https://doi.org/10.1016/0022-2836(73)90011-9
+
+- Tien MZ, Meyer AG, Sydykova DK, Spielman SJ, Wilke CO. (2013). Maximum Allowed Solvent Accessibilities of Residues in Proteins. *PLOS ONE*, 8(11), e80635.  
+  https://doi.org/10.1371/journal.pone.0080635
+
+- Cock PJA et al. (2009). Biopython: freely available Python tools for computational molecular biology and bioinformatics. *Bioinformatics*, 25(11), 1422–1423.  
+  https://doi.org/10.1093/bioinformatics/btp163
+
+- Pettersen EF et al. (2021). UCSF ChimeraX: Structure visualization for researchers, educators, and developers. *Protein Science*, 30(1), 70–82.  
+  https://doi.org/10.1002/pro.3943
+
+  ## Research Log
 
 ### Day 1 - 29 November 2026
 - Initiated the research project.
