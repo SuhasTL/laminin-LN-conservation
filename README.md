@@ -734,6 +734,61 @@ Relative solvent accessibility was calculated by dividing the observed residue-s
 
 Residues with RSA values of at least 25% were classified as exposed, while residues below this threshold were classified as buried. This threshold was selected for the purposes of the present analysis.
 
+### Quantitative Solvent Accessibility Results
+
+Solvent accessibility was evaluated for all 240 residues of the human LAMB1 LN domain. Residues were classified as exposed or buried using a relative solvent accessibility (RSA) threshold of 25% in the full-length predicted protein structure.
+
+| Residue Group | Total Residues | Exposed | Buried | Exposed (%) | Buried (%) |
+|---|---:|---:|---:|---:|---:|
+| Entire LN domain | 240 | 106 | 134 | 44.17 | 55.83 |
+| Common conserved residues | 45 | 4 | 41 | 8.89 | 91.11 |
+| Other LN domain residues | 195 | 102 | 93 | 52.31 | 47.69 |
+
+#### Accessibility Distribution
+
+![Accessibility distribution](solvent_accessibility/LAMB1_LN_accessibility_distribution.png)
+
+**Figure:** Comparison of solvent accessibility between common conserved residues and other residues within the LN domain.
+
+#### Residue-Level Accessibility Profile
+
+![RSA profile](solvent_accessibility/LAMB1_LN_RSA_profile.png)
+
+**Figure:** Relative solvent accessibility across the human LAMB1 LN domain, highlighting common conserved residues and the selected 25% accessibility threshold.
+
+#### Comparison of Isolated Domain and Full-Length Protein
+
+![RSA context comparison](solvent_accessibility/LAMB1_LN_RSA_context_comparison.png)
+
+**Figure:** Comparison of residue-level relative solvent accessibility calculated using the isolated LN domain and the full-length predicted LAMB1 structure.
+
+### Identification of Potential pH-Sensitive Residues
+
+Among the four exposed common conserved residues, one residue contained an ionisable side chain and was identified as an initial candidate for subsequent pH-dependent analysis.
+
+| Parameter | Result |
+|---|---|
+| Residue | Aspartate (D245) |
+| Human LAMB1 position | 245 |
+| ConSurf conservation grade | 8 |
+| ConSurf conservation score | −0.828 |
+| Solvent-accessible surface area | 49.325 Å² |
+| Isolated domain RSA | 25.557% |
+| Full-length protein RSA | 25.557% |
+| AlphaFold pLDDT | 77.38 |
+
+Asp245 was selected for further investigation because of its evolutionary conservation, predicted solvent accessibility and ionisable carboxyl group.
+
+### Interpretation and Discussion
+
+The accessibility analysis revealed that 91.11% of the common conserved residues were classified as buried, compared with 47.69% of the remaining LN domain residues. This suggests that many of the conserved residues may contribute to maintaining the structural organisation and stability of the LN domain.
+
+Only four of the 45 common conserved residues were classified as exposed. Among these, Asp245 was identified as an ionisable residue suitable for further computational investigation.
+
+However, the RSA of Asp245 was only slightly above the selected accessibility threshold. Its classification should therefore be interpreted cautiously.
+
+These findings provide a basis for subsequent pKa prediction and protonation analysis. They do not establish a direct role for Asp245 in laminin polymerisation or molecular interactions. Experimental validation would be required to determine its functional significance.
+
 ### Structural Visualisation of Conserved Residue Accessibility
 
 The common conserved residues were mapped onto the AlphaFold-predicted LN domain structure using UCSF ChimeraX according to their calculated accessibility.
