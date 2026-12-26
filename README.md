@@ -824,7 +824,173 @@ Furthermore, residue-level solvent accessibility does not necessarily establish 
 ### Data Availability
 
 The computational analysis, residue-level datasets and structural visualisations are documented in
+## pKa Prediction and pH-Dependent Protonation Analysis
+
+### Background and Rationale
+
+Protein protonation states depend on environmental pH and the local molecular environment of ionisable residues. Changes in protonation can influence electrostatic interactions, hydrogen bonding and protein stability.
+
+Following the evolutionary conservation and solvent accessibility analyses, residue-specific pKa predictions were performed to investigate potential pH-dependent behaviour within the human LAMB1 LN domain.
+
+### Objectives
+
+- Predict residue-specific pKa values using PROPKA.
+- Compare predictions obtained from isolated and full-length structural contexts.
+- Estimate residue protonation at different pH values.
+- Integrate protonation predictions with evolutionary conservation, solvent accessibility and structural confidence.
+- Identify potential candidates for further structural and functional investigation.
+
+### Computational Methodology
+
+| Parameter | Description |
+|---|---|
+| Protein | Human laminin subunit beta-1 |
+| UniProt accession | P07942 |
+| Domain | LN domain |
+| Residue range | 31–270 |
+| Structural source | AlphaFold Database |
+| pKa prediction tool | PROPKA |
+| Data processing | Python, Pandas and NumPy |
+| Graphical analysis | Matplotlib |
+| Structural visualisation | UCSF ChimeraX |
+| Investigated pH values | 7.4, 6.0, 5.0 and 4.0 |
+
+PROPKA calculations were performed independently using the isolated LN domain and the full-length LAMB1 structure. Residue-specific predictions were extracted and matched using amino acid identity, chain identifier and residue position.
+
+Full-length LAMB1 predictions were used as the primary dataset for protonation calculations to retain the predicted influence of neighbouring protein regions.
+
+Protonated fractions were estimated using the Henderson–Hasselbalch equation. Predictions were subsequently integrated with the conservation, solvent accessibility and AlphaFold confidence datasets generated during earlier stages of the project.
+
+### Data Validation
+
+A total of 85 ionisable side-chain records were obtained. All 85 records successfully matched the corresponding solvent accessibility data.
+
+Seven cysteine records containing exceptional predicted pKa values of 99.99 were excluded from quantitative pKa comparison. These values were retained in the original dataset for transparency but were not interpreted as conventional physical pKa estimates.
+
+| Parameter | Result |
+|---|---:|
+| Total residue records | 85 |
+| Valid paired pKa predictions | 78 |
+| Excluded paired predictions | 7 |
+| Successfully matched accessibility records | 85 |
+| Accessibility matching rate | 100% |
+
+### Comparison of Structural Contexts
+
+| Statistical parameter | Result |
+|---|---:|
+| Mean pKa difference (full-length minus isolated) | 0.0404 |
+| Mean absolute pKa difference | 0.1545 |
+| Maximum absolute pKa difference | 2.3000 |
+| Standard deviation of pKa differences | 0.4929 |
+
+![Comparison of predicted pKa values](pKa_analysis/LAMB1_LN_pKa_context_comparison.png)
+
+**Figure:** Comparison of residue-specific pKa predictions obtained from the isolated LN domain and full-length LAMB1 structure. The diagonal represents identical predicted pKa values.
+
+The relatively small mean absolute difference indicates overall agreement between the two structural contexts for the retained residue predictions. However, the maximum difference demonstrates that individual residues may be sensitive to their surrounding structural environment.
+
+### Identification of Potential pH-Sensitive Residues
+
+Residues exhibiting a predicted protonation change of at least 20 percentage points between pH 7.4 and pH 4.0 were classified as potentially pH-sensitive.
+
+This threshold was selected as an exploratory screening criterion for the present study.
+
+| Parameter | Number of residues |
+|---|---:|
+| Potentially pH-sensitive residues | 32 |
+| Glutamate | 17 |
+| Aspartate | 8 |
+| Histidine | 7 |
+| Exposed residues | 21 |
+| Buried residues | 11 |
+| Common conserved pH-sensitive residues | 3 |
+
+### Integration with Evolutionary Conservation and Solvent Accessibility
+
+Three residues satisfied both the common-conservation and pH-sensitivity criteria.
+
+An additional exploratory screen was performed to identify exposed candidates using a ConSurf grade of at least 7, relative solvent accessibility of at least 25%, pLDDT of at least 70 and a protonation change of at least 20 percentage points.
+
+Two residues satisfied these additional criteria.
+
+Asp245 was retained as a comparison residue because it had previously been identified as a common conserved and exposed ionisable residue.
+
+| Residue | Predicted pKa | ConSurf grade | RSA (%) | pLDDT | Protonation change (pp) |
+|---|---:|---:|---:|---:|---:|
+| Asp41 | 5.39 | 8 | 5.81 | 89.44 | 95.12 |
+| His135 | 5.14 | 8 | 22.54 | 90.88 | 92.70 |
+| Glu128 | 3.52 | 8 | 16.81 | 85.44 | 24.86 |
+| Glu204 | 5.02 | 7 | 34.97 | 91.75 | 90.87 |
+| Glu115 | 4.34 | 7 | 32.34 | 92.06 | 68.54 |
+| Asp245 | 2.23 | 8 | 25.56 | 77.38 | 1.67 |
+
+*pp: percentage points. Protonation changes were calculated between pH 7.4 and pH 4.0.*
+
+### Predicted Protonation Behaviour
+
+![Predicted protonation curves](pKa_analysis/LAMB1_LN_candidate_protonation_curves.png)
+
+**Figure:** Predicted protonation curves of six selected LN domain residues calculated using full-length LAMB1 pKa predictions.
+
+![Protonation heatmap](pKa_analysis/LAMB1_LN_protonation_heatmap.png)
+
+**Figure:** Predicted protonated fractions of selected residues at pH 7.4, 6.0, 5.0 and 4.0.
+
+Asp41, His135 and Glu204 exhibited substantial predicted changes in protonation across the investigated pH range. Glu115 and Glu128 exhibited comparatively smaller changes.
+
+Asp245 showed limited protonation change because its predicted pKa of 2.23 was below the investigated pH range.
+
+### Structural Mapping of Selected Residues
+
+Selected residues were mapped onto the predicted LN domain structure using UCSF ChimeraX.
+
+![Cartoon representation of selected residues](pKa_analysis/LAMB1_LN_pH_sensitive_cartoon.png)
+
+**Figure:** Cartoon representation showing the structural localisation of selected residues within the human LAMB1 LN domain.
+
+![Molecular surface representation](pKa_analysis/LAMB1_LN_pH_sensitive_surface.png)
+
+**Figure:** Molecular surface representation of selected residues within the human LAMB1 LN domain.
+
+| Colour | Residue classification |
+|---|---|
+| Red | Common conserved pH-sensitive residues: Asp41, Glu128 and His135 |
+| Orange | Exposed pH-sensitive candidates: Glu115 and Glu204 |
+| Blue | Comparison residue: Asp245 |
+| Grey | Remaining LN domain residues |
+
+### Interpretation and Discussion
+
+Integration of evolutionary conservation, solvent accessibility and predicted protonation behaviour revealed distinct characteristics among ionisable residues within the LN domain.
+
+Asp41, His135 and Glu128 satisfied both conservation criteria and exhibited predicted pH-dependent protonation changes. However, all three were classified as buried according to the selected relative solvent accessibility threshold. These residues may represent candidates for investigating internal molecular interactions and structural stability.
+
+Glu115 and Glu204 exhibited greater solvent accessibility, relatively high structural confidence and substantial predicted protonation changes. Although they did not satisfy the original common-conservation criterion, their ConSurf grades supported their selection under the broader exploratory screening approach.
+
+Asp245 provided a contrasting result. Despite being common conserved and classified as exposed, its predicted pKa of 2.23 resulted in limited protonation change within the investigated pH range.
+
+No residue simultaneously satisfied the original common-conservation, solvent-exposure and pH-sensitivity criteria. This observation demonstrates the importance of integrating multiple computational parameters rather than relying on conservation or solvent accessibility alone.
+
+The identified residues represent computationally selected candidates for further investigation rather than experimentally established functional sites.
+
 ### Limitations
+
+- PROPKA predictions were based on computationally predicted protein structures.
+- Exceptional cysteine pKa values were excluded from quantitative comparison.
+- Protonation fractions were estimated using an independent-site Henderson–Hasselbalch approximation.
+- The selected conservation, accessibility and protonation thresholds were exploratory.
+- Solvent accessibility was calculated using a predicted monomeric structure rather than the assembled laminin heterotrimer.
+- The pH 4.0 condition represents an acidic computational test condition rather than a physiological extracellular environment.
+- Structural visualisations demonstrate residue localisation and do not establish pH-induced conformational changes.
+- Experimental validation is required to establish the functional relevance of the identified residues.
+
+### Data Availability and Reproducibility
+
+The original PROPKA outputs, processed quantitative datasets, graphical results, structural visualisations and analysis notebook are available in the [pKa_analysis](pKa_analysis/) directory.
+
+### Limitations
+
 
 Differences in annotated LN-domain boundaries may contribute to terminal alignment gaps. The sequence conservation analysis was limited to six selected vertebrate species and may not fully represent broader evolutionary diversity.
 
