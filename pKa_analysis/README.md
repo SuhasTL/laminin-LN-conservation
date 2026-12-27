@@ -113,6 +113,31 @@ Three residues satisfied both conservation criteria, while two additional expose
 
 Asp245 exhibited limited predicted protonation change despite its conservation and solvent accessibility, highlighting the importance of considering residue-specific pKa values when identifying potentially pH-sensitive residues.
 
+## Integration with Electrostatic Analysis
+
+The predicted pKa values and pH-dependent
+protonation profiles were used to select six
+residues for subsequent electrostatic analysis.
+
+Glu115 and Glu204 were prioritised based on
+their solvent accessibility, predicted
+protonation changes and structural confidence.
+
+Subsequent APBS calculations indicated an
+increase in local electrostatic potential
+around both residues under acidic conditions.
+
+Asp41 showed a substantial predicted change
+but was represented by only one local
+electrostatic sampling point. Its interpretation
+was therefore limited.
+
+These findings provide computational hypotheses
+for further investigation rather than direct
+evidence of involvement in laminin polymerisation.
+
+The electrostatic analysis is documented in the
+[electrostatic analysis folder](../electrostatic_analysis/).
 ## Limitations
 
 The analysis relies on computationally predicted structures, empirical pKa estimates and approximate protonation calculations. The selected residues represent exploratory candidates rather than experimentally validated functional sites.
